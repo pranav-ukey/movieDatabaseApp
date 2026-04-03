@@ -1,0 +1,9 @@
+.searchPageContainer {
+  min-height: 99vh;
+  background-color: #111827;
+  padding: 50px;
+}
+
+.searchHeading {
+  color: white;
+}

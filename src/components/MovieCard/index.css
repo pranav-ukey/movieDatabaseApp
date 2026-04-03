@@ -1,0 +1,25 @@
+.movie-card {
+  height: 480px;
+  width: 200px;
+  margin-right: 22px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.moviePosterImg{
+  height: 300px;
+  width: 200px;
+}
+
+.movieTitle {
+  font-family: 'Roboto';
+  font-size: 22px;
+  color: white;
+}
+
+.movieRating {
+  color: white;
+}
+
